@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://forcedeve.github.io/blackholeos-apt
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/blackholeos-archive-keyring.gpg

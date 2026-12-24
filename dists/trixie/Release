@@ -1,0 +1,25 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Thu, 24 Dec 2026 15:08:26 +0000
+Description: BlackholeOS packages for Debian 13 trixie
+Label: BlackholeOS
+Origin: BlackholeOS
+Suite: trixie
+Version: 13
+MD5Sum:
+ b145781a327b2bd8b54b16ba2fc8074a            25888 main/binary-amd64/Packages
+ 4d61f65ef964c82aa436bf5f9d4332e1             7783 main/binary-amd64/Packages.gz
+ 225c8ae717123d5c42f431a1507a2003             7184 main/binary-amd64/Packages.xz
+SHA1:
+ 4dcc125446911ff399d90ffd6f30bf044ea6d5a1            25888 main/binary-amd64/Packages
+ 2c5f7a4ddbb0ed269260a7cbb83669a13a8237e0             7783 main/binary-amd64/Packages.gz
+ 9bf584e5e5ac1dc6ffd862bd39bc20bc46968484             7184 main/binary-amd64/Packages.xz
+SHA256:
+ 3458e799b0eafed963815f3c887b23ff7774ba3ed5bd952df68dcc5f9ede1f3f            25888 main/binary-amd64/Packages
+ 6af098a59eeaf28f79f67bde83fc2b1d4e079572d4d8ea0b832fb87e85094ec5             7783 main/binary-amd64/Packages.gz
+ cbc2bd2e912f2928bfefe1b7dff8016f15a7587f4045ad45669be310152d7efb             7184 main/binary-amd64/Packages.xz
+SHA512:
+ 0b22c9b1f8b19618f9a0ec4211160713ae9435692d9a3fa77f95ef91e4688fa1ec04cb9fdabb4dd42bd108b4f3813d36833c39ff4bab83c8fa75a2c089bab04c            25888 main/binary-amd64/Packages
+ 4136e40911281825e895571890b24536bf00da78f398d670ab4f49bea74b2dd2317baf5b2563b8fe71b898a64400df63775f92310b0f6b0e03b45f6ec96ce373             7783 main/binary-amd64/Packages.gz
+ 923864f1a98aa0f9b72ecfe1a63c9c7a8de94a8bf1f10f2960b657396ca5a05a3c11af92080bb0cf5a0a703ee974a8f00e6b79d3c9ee935019edce846f29b6d4             7184 main/binary-amd64/Packages.xz

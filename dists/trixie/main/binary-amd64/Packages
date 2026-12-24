@@ -1,0 +1,457 @@
+Package: blackholeos-base
+Architecture: all
+Version: 0.3.33
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: libnotify-bin, libglib2.0-bin, dconf-cli, network-manager, wpasupplicant, wireless-regdb, xdg-user-dirs, alsa-ucm-conf, brightness-udev, rtkit, usbmuxd, libmtp-runtime, fonts-liberation, wl-clipboard, libdecor-0-plugin-1-gtk, at-spi2-core, openssh-client, avahi-daemon, libnss-mdns, zsh, zsh-autosuggestions, zsh-syntax-highlighting, xsettingsd, x11-xserver-utils, fzf, zoxide, command-not-found
+Recommends: flatpak, systemd-zram-generator
+Filename: pool/trixie/main/b/blackholeos-base/blackholeos-base_0.3.33_all.deb
+Size: 34780
+MD5sum: 8220f61b7688e7bbef93bbad202b8c53
+SHA1: a7999494fb7eb0ab6702870d16328404e3fc9271
+SHA256: 05dd7924e4bdef5192ec4fd859e3310f5d5a2616ae445ba02da58cbd74445d58
+SHA512: 9e46751c5e5cc84d386cd2562852639a2a6ba5a8c1c64bffe258dd8391f17b8cc4d5f0c156a36bd2fa31fbcf9b09a55ab9c0e8c3441510f132132e25e6cbd55f
+Description: BlackholeOS identity, defaults and updates
+ Names the system BlackholeOS (os-release, GRUB menu, boot screen, console
+ login banner), its fastfetch logo, per-user first-login setup, and the
+ optional software the installer offers (in place of Debian's task list).
+ .
+ Updates: reminds you about pending updates (security fixes every 2 hours
+ until installed), blackholeos-update installs them all, and
+ blackholeos-upgrade moves to the next Debian release once BlackholeOS
+ supports it. Also sets up Flathub and compressed RAM swap.
+
+Package: blackholeos-base
+Architecture: all
+Version: 0.3.34
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: libnotify-bin, libglib2.0-bin, dconf-cli, blackholeos-netmon, network-manager, wpasupplicant, wireless-regdb, xdg-user-dirs, alsa-ucm-conf, brightness-udev, rtkit, usbmuxd, libmtp-runtime, fonts-liberation, wl-clipboard, libdecor-0-plugin-1-gtk, at-spi2-core, openssh-client, avahi-daemon, libnss-mdns, zsh, zsh-autosuggestions, zsh-syntax-highlighting, xsettingsd, x11-xserver-utils, fzf, zoxide, command-not-found
+Recommends: flatpak, systemd-zram-generator
+Filename: pool/trixie/main/b/blackholeos-base/blackholeos-base_0.3.34_all.deb
+Size: 34784
+MD5sum: d0b2062eba5b8a17f3694ed16bae7b94
+SHA1: cbe4336fe7b5ff7275531b54f56d1463371dc6c6
+SHA256: cf9705a7303ed91704dad48f9d1b83f014d6043d6ddf840c9c02e01be7ad89d6
+SHA512: 600ab47d8a3d7c6d35c6c0f3dd986fa5f45319dd97f483341faba56b6b355d13bc9525586f907e0e10fe1368ed1b997b233a718b73c9dc96e39020c3a67b6ca3
+Description: BlackholeOS identity, defaults and updates
+ Names the system BlackholeOS (os-release, GRUB menu, boot screen, console
+ login banner), its fastfetch logo, per-user first-login setup, and the
+ optional software the installer offers (in place of Debian's task list).
+ .
+ Updates: reminds you about pending updates (security fixes every 2 hours
+ until installed), blackholeos-update installs them all, and
+ blackholeos-upgrade moves to the next Debian release once BlackholeOS
+ supports it. Also sets up Flathub and compressed RAM swap.
+
+Package: blackholeos-base
+Architecture: all
+Version: 0.3.36
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: libnotify-bin, libglib2.0-bin, dconf-cli, blackholeos-netmon, network-manager, wpasupplicant, wireless-regdb, xdg-user-dirs, alsa-ucm-conf, brightness-udev, rtkit, usbmuxd, libmtp-runtime, fonts-liberation, wl-clipboard, libdecor-0-plugin-1-gtk, at-spi2-core, openssh-client, avahi-daemon, libnss-mdns, zsh, zsh-autosuggestions, zsh-syntax-highlighting, xsettingsd, x11-xserver-utils, fzf, zoxide, command-not-found
+Recommends: flatpak, systemd-zram-generator
+Filename: pool/trixie/main/b/blackholeos-base/blackholeos-base_0.3.36_all.deb
+Size: 36932
+MD5sum: abbffeccb04c7da3e032711ce20aa362
+SHA1: 98b845c33d0aa0652e8b4c910177d1275c666cda
+SHA256: 6bdeccf2128ae36d8cfd0dfc5a0fedf58a86d06aa6e3d4a5a3760a4555d1c007
+SHA512: 6293c0b1c771d5b9c8c4011a4865358d2150e5d14cb0b4036a816705ca1f0b7ef9f713261505640527d56037b77712553ca4f9f107ae002819e7ea47aba41c87
+Description: BlackholeOS identity, defaults and updates
+ Names the system BlackholeOS (os-release, GRUB menu, boot screen, console
+ login banner), its fastfetch logo, per-user first-login setup, and the
+ optional software the installer offers (in place of Debian's task list).
+ .
+ Updates: reminds you about pending updates (security fixes every 2 hours
+ until installed), blackholeos-update installs them all, and
+ blackholeos-upgrade moves to the next Debian release once BlackholeOS
+ supports it. Also sets up Flathub and compressed RAM swap.
+
+Package: blackholeos-boot
+Architecture: all
+Version: 0.1.7
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: refind, efibootmgr, mokutil, openssl, sbsigntool, util-linux
+Filename: pool/trixie/main/b/blackholeos-boot/blackholeos-boot_0.1.7_all.deb
+Size: 505208
+MD5sum: e5998244d37a5a9a35dbdd49d51b761d
+SHA1: f984cd09c0ca24095450f567717be4c7cea01372
+SHA256: 13a8f9a41f8e338f760ea2d8a1a6745f61b14e1f9c5d231bc92c57a66f90c065
+SHA512: 8a897c35ea10d03d00de613363f6eb201779b910379971279bb1fef2c85fa3fd620a546a5b7f86abe65d28e4dd5b85362331af9c697df3e3d5196eaf46896279
+Description: BlackholeOS boot menu (rEFInd, no GRUB)
+ Starts BlackholeOS with rEFInd: every system is an icon (BlackholeOS,
+ Windows, ...), with buttons for the firmware (UEFI/BIOS) setup, restart and
+ shut down. rEFInd starts the kernel itself, so there is no GRUB menu in
+ between. blackholeos-boot-setup installs it (the BlackholeOS installer runs
+ it); with Secure Boot it uses Debian's shim and this computer's own key.
+
+Package: blackholeos-boot
+Architecture: all
+Version: 0.1.8
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: refind, efibootmgr, mokutil, openssl, sbsigntool, util-linux
+Filename: pool/trixie/main/b/blackholeos-boot/blackholeos-boot_0.1.8_all.deb
+Size: 505428
+MD5sum: 2b7c6e5021f3b8ceab07829c1fa7a71d
+SHA1: 6997ec5c0f12d78a7d6f90de3c939bf469d77c77
+SHA256: e762a46d0a7c37554ea2cd12b980d6471d40cfb19f755c5c3862c309772ad398
+SHA512: 38489064feb058fe074e890861624d5a678223843fe91a7bde747b9987026d3a4d67a9d4f8bbc1416db12fd7dee47a050193f6889fc19c12f0ecf14ffc648b70
+Description: BlackholeOS boot menu (rEFInd, no GRUB)
+ Starts BlackholeOS with rEFInd: every system is an icon (BlackholeOS,
+ Windows, ...), with buttons for the firmware (UEFI/BIOS) setup, restart and
+ shut down. rEFInd starts the kernel itself, so there is no GRUB menu in
+ between. blackholeos-boot-setup installs it (the BlackholeOS installer runs
+ it); with Secure Boot it uses Debian's shim and this computer's own key.
+
+Package: blackholeos-boot
+Architecture: all
+Version: 0.1.9
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: refind, efibootmgr, mokutil, openssl, sbsigntool, util-linux
+Filename: pool/trixie/main/b/blackholeos-boot/blackholeos-boot_0.1.9_all.deb
+Size: 506584
+MD5sum: 0c2b75157fb2ca82b0ffdea939e40f94
+SHA1: 026923ccdd64478fa5d2a54c52bc8b040f918190
+SHA256: e684e3b9f08397a94c0b5f538f082d4c8f7b6a36a3fb07ccb929d0dd776c393b
+SHA512: 2f48d34abb5540e11684a05f302da01ca2817513774a85b7b40c835753103fae0835097c9af02514f343970e284abfc1ac7dafd7b3a371f76d070f71d3bc1747
+Description: BlackholeOS boot menu (rEFInd, no GRUB)
+ Starts BlackholeOS with rEFInd: every system is an icon (BlackholeOS,
+ Windows, ...), with buttons for the firmware (UEFI/BIOS) setup, restart and
+ shut down. rEFInd starts the kernel itself, so there is no GRUB menu in
+ between. blackholeos-boot-setup installs it (the BlackholeOS installer runs
+ it); with Secure Boot it uses Debian's shim and this computer's own key.
+
+Package: blackholeos-drivers
+Architecture: all
+Version: 0.2.3
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: bash, pciutils, kmod, util-linux
+Recommends: mokutil, nvidia-detect
+Filename: pool/trixie/main/b/blackholeos-drivers/blackholeos-drivers_0.2.3_all.deb
+Size: 8084
+MD5sum: 1e40ef890295e82ce4c9a1075ba73494
+SHA1: 959a33ee27b2da8cd4d6baf72e339be45e299c68
+SHA256: c9c0d7d0f5e5f19b833c75f1af615c6604b6149eb98f87c13c1f0ab2b7cb45a6
+SHA512: ff21437b2aabea64b0598f7f397c3168ec3f3d8a435707b58829f6f69d8c34c256fc4ea1c672063a8cb67a94161d554d13e59923d14780c49d084a8cbf3dfe8b
+Description: find and install the drivers this computer needs
+ "blackholeos-drivers" shows the graphics cards and which NVIDIA driver they
+ need; "sudo blackholeos-drivers install" installs it (with Secure Boot key
+ enrollment when needed). Cards Debian supports get Debian's driver; newer ones
+ (RTX 50 and later) get NVIDIA's open driver from NVIDIA's Debian 13 repository,
+ held on one branch until "blackholeos-drivers upgrade". Also turns on NVIDIA
+ kernel modesetting for Wayland.
+
+Package: blackholeos-drivers
+Architecture: all
+Version: 0.2.4
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: bash, pciutils, kmod, util-linux
+Recommends: mokutil, nvidia-detect
+Filename: pool/trixie/main/b/blackholeos-drivers/blackholeos-drivers_0.2.4_all.deb
+Size: 8192
+MD5sum: a3c88a234d7ac82843eb943c91fd0715
+SHA1: 18bbb4b9addf887f104f1e4fe72470fc1aa7ffa3
+SHA256: 84f430d10b1df591bbe30f8b813399b4751b481fe51dca56ba603e902e5d96a3
+SHA512: ff5b61818d43f62ded05239219e41902f57c8ef6573b563b9a69c988d84ef037ba5d594964ae2eb66161661fa5c4eabe0535e9c1488bcfd2d742b49a41148658
+Description: find and install the drivers this computer needs
+ "blackholeos-drivers" shows the graphics cards and which NVIDIA driver they
+ need; "sudo blackholeos-drivers install" installs it (with Secure Boot key
+ enrollment when needed). Cards Debian supports get Debian's driver; newer ones
+ (RTX 50 and later) get NVIDIA's open driver from NVIDIA's Debian 13 repository,
+ held on one branch until "blackholeos-drivers upgrade". Also turns on NVIDIA
+ kernel modesetting for Wayland.
+
+Package: blackholeos-drivers
+Architecture: all
+Version: 0.2.5
+Priority: optional
+Section: admin
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: bash, pciutils, kmod, util-linux
+Recommends: mokutil, nvidia-detect
+Filename: pool/trixie/main/b/blackholeos-drivers/blackholeos-drivers_0.2.5_all.deb
+Size: 8188
+MD5sum: 1e5b57d3a4e5903c496f8b4ebfddcfb9
+SHA1: 3f48553de444fd8e1a495bd9c955453c53ee91d1
+SHA256: f3b8ef8617a16be0cbc3329d354dc426f553f20d78d4ce6b048be318a7cba13f
+SHA512: 1a5bc179112bc0e08089cddd00493a2099f09f0db130e859440875e85bf547f69a52e07d74a080967fd9a2697b19e62b3e9dafc2c41af368e748799c4063114d
+Description: find and install the drivers this computer needs
+ "blackholeos-drivers" shows the graphics cards and which NVIDIA driver they
+ need; "sudo blackholeos-drivers install" installs it (with Secure Boot key
+ enrollment when needed). Cards Debian supports get Debian's driver; newer ones
+ (RTX 50 and later) get NVIDIA's open driver from NVIDIA's Debian 13 repository,
+ held on one branch until "blackholeos-drivers upgrade". Also turns on NVIDIA
+ kernel modesetting for Wayland.
+
+Package: blackholeos-netmon
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: net
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), iproute2, nftables, pkexec, polkitd
+Filename: pool/trixie/main/b/blackholeos-netmon/blackholeos-netmon_0.1.0_all.deb
+Size: 14384
+MD5sum: 9e2cf538237b223fa6e5fe4ee73700db
+SHA1: 969041168dd4a87201b6a574b39fe1c044ad6fc3
+SHA256: b63ba9c5e3ef8d8cddaf77d782dce8caad35849e43ea92c88a70ace9f3dc0ca6
+SHA512: 760479a818c33189b2eb4bf84bafeeb60e0898e28d54ea9c2b381e862291d8e3d004fc4980c48441f0238a6d6995ea1ef00e02da56366c179004f746bc8f6612
+Description: Network Monitor: which apps use the network, and putting one first
+ Shows each app's download and upload as it happens (from the kernel's own
+ counters: watching costs nothing). Any app can be given High, Low or Background
+ priority (like nice), a share of the connection, or a speed limit, for download,
+ upload or both, until Stop. Uses the kernel's traffic shaping (HTB, nftables
+ marks per process group), only while a rule is on.
+
+Package: fhi
+Architecture: amd64
+Version: 0.1.10
+Priority: optional
+Section: utils
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Provides: x-terminal-emulator
+Depends: zsh, libgtk-4-1 (>= 4.8), libvte-2.91-gtk4-0 (>= 0.70), libglib2.0-0, libpango-1.0-0, libfontconfig1
+Recommends: git, gvfs, gvfs-fuse, unzip, ffmpeg | ffmpegthumbnailer
+Suggests: gvfs-backends, p7zip-full | 7zip, unrar, webp-pixbuf-loader
+Filename: pool/trixie/main/f/fhi/fhi_0.1.10_amd64.deb
+Size: 1318244
+MD5sum: 890b832ee8b4681b60ebfff8e2376644
+SHA1: f2c157baa09b14b5a04d075daea50c2d7abfc36b
+SHA256: a5060047dbb6a1b2f52e8e3bb650f27135e077ab5add2d5fed269e0a4e487044
+SHA512: c7f7d1d08ee976eb7d0f3809f3b6ee9024bbcb2839d21a0af05010e685729175fd96bba55bee08fa8f968e5432fb621fa515bf077577dd634c1bbc7c40412507
+Description: Terminal with a file list that previews what your command will do
+ FHI is a GTK4 terminal that always runs zsh. Next to the terminal it shows
+ the current folder and highlights the files the command you are typing
+ would touch, create or delete, including what build and packaging tools
+ (make, cmake, makepkg, cargo, ...) would use. Shows file-type icons, can peek
+ into folders, previews what git commit and git push will include (needs git),
+ shows a session card for ssh, and can be themed with simple theme files.
+
+Package: fhi
+Architecture: amd64
+Version: 0.1.9
+Priority: optional
+Section: utils
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Provides: x-terminal-emulator
+Depends: zsh, libgtk-4-1 (>= 4.8), libvte-2.91-gtk4-0 (>= 0.70), libglib2.0-0, libpango-1.0-0, libfontconfig1
+Recommends: git, gvfs, gvfs-fuse, unzip, ffmpeg | ffmpegthumbnailer
+Suggests: gvfs-backends, p7zip-full | 7zip, unrar, webp-pixbuf-loader
+Filename: pool/trixie/main/f/fhi/fhi_0.1.9_amd64.deb
+Size: 1315744
+MD5sum: bb7572d27144a9d837747f224e2187a3
+SHA1: e735aaa2bfb89f5adbb1fcaaa09426612567046a
+SHA256: 9ee41e84beb6539a80abfd8118fa82620df928373710b5cecf1a8d532be4fce7
+SHA512: ecfb6ca36554818eb4fa5e60c157bff3506ad0ba34474c810cd5d3555ceb1561a51ddf8dda632f9bf6956a296382ac37e8930f79e775e090d0bdfe454a281870
+Description: Terminal with a file list that previews what your command will do
+ FHI is a GTK4 terminal that always runs zsh. Next to the terminal it shows
+ the current folder and highlights the files the command you are typing
+ would touch, create or delete, including what build and packaging tools
+ (make, cmake, makepkg, cargo, ...) would use. Shows file-type icons, can peek
+ into folders, previews what git commit and git push will include (needs git),
+ shows a session card for ssh, and can be themed with simple theme files.
+
+Package: lnome-effect-genie
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 22
+Filename: pool/trixie/main/l/lnome-effect-genie/lnome-effect-genie_0.1.0_all.deb
+Size: 1654
+MD5sum: f999c81e3b318dada3886690d61eda8e
+SHA1: b87fbcb6c30076ca697db5b32418ba73d1237053
+SHA256: 04256c7ba13aba770e575941a54242626e22201d8484d61954e3f4256f08b0b5
+SHA512: b9fed3a444960a5b206ba77a8c55a5986504be355916ba2d08fa380b8acead7c4f83a0b810ccde4eb3de0900469556ce182783c3875a737d872709ac065f0e07
+Description: Genie window effect for lnome
+ Minimised windows pour into their dock icon.
+
+Package: lnome-material-copper
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 21
+Filename: pool/trixie/main/l/lnome-material-copper/lnome-material-copper_0.1.0_all.deb
+Size: 856
+MD5sum: 8148ee57c4289178c9a2b8e495744600
+SHA1: 35a2c1ef10ccb5318976afca697ba265586c333e
+SHA256: 60250637c6e6c979697eef47334b5be4f4865518ff165946c8f4c5ff0e2533fb
+SHA512: 03e398ef7e4b9680f5eb9dfe89081f1aa4b816c07d6142b9b20b6e17e3986faec76769af65630ad62c02f3196faf00b77936201722f3cac81de56927487c7e59
+Description: Copper material for lnome's top bar and dock
+
+Package: lnome-scene-lava-lamp
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 22
+Filename: pool/trixie/main/l/lnome-scene-lava-lamp/lnome-scene-lava-lamp_0.1.0_all.deb
+Size: 1386
+MD5sum: 0a32158698016620c4d21494a5ce1db9
+SHA1: 3496195e7b3cd9fc2c10183559c7a40f6f6cabbe
+SHA256: 29f40ec629dcfb0cb5526465e24a4e07dd0f8f7693535a4fd2a42485dc8c02a7
+SHA512: 389dbbdf656176efc4f3c0f2cf4ea3f3e3848bd405c8e06abcb2f04e7370cd9d595d3ff1a1d3ef6ae14e4a5a30ffaf99104597254e31aa6238774b772cae26a3
+Description: Lava lamp wallpaper for lnome
+ A generated, animated wallpaper: soft blobs that rise, sink and merge.
+
+Package: lnome-shape-hexagon
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 21
+Filename: pool/trixie/main/l/lnome-shape-hexagon/lnome-shape-hexagon_0.1.0_all.deb
+Size: 880
+MD5sum: b974b27a66c9765c87f49601d1bf1ccc
+SHA1: 740a77553821b447a02a628367b502ac6e1eaec3
+SHA256: 3d8377bd029137f0f306a33baefe5d0975b07434e31c5efe7d22c7cee85369a6
+SHA512: 974fa715e173d7e305941e410fb8146b0086c8e4e433da98cf5fc917b0d761030a308d32aeed05a61404aa3dfae517c3689750c5929ac7c8d2d97c200377d92c
+Description: Hexagon shape for lnome's top bar and dock
+
+Package: lnome-tablet
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 39
+Depends: libgtk-4-1, libjson-glib-1.0-0
+Filename: pool/trixie/main/l/lnome-tablet/lnome-tablet_0.1.0_amd64.deb
+Size: 8740
+MD5sum: e9f712e4cb423bab9c10fe6faf27d2ea
+SHA1: 85cab414fbb342bd0131b68cd4da8c21cb3f79f2
+SHA256: c4175c8a208ff37fdd3a526c1ea399eb953960c375ff8426385eaaf1391f280f
+SHA512: 9f645f2b16ba6d39522bc127ffd3f0d7e47218a460ba2fc90f8ee4f6bd8617aebe9aac96f4aee6f740b515f43359627fbce5d867acfc1e5c3c160e4baa3e8af4
+Description: Drawing tablets for lnome
+ Adds a Drawing Tablet page to lnome Settings.
+
+Package: lnome-widget-clock
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 35
+Depends: libcairo2, libglib2.0-0
+Filename: pool/trixie/main/l/lnome-widget-clock/lnome-widget-clock_0.1.0_amd64.deb
+Size: 6068
+MD5sum: 513ff6b68520a55ef2e643b3abd517b2
+SHA1: 858d7803b26e4e4bdf1b346c5ba18aa04eb1e5a8
+SHA256: 3e6390b5baaf124835f0fbbeb16fcb143ffe99e2dae946efd22dbb26d1757363
+SHA512: b5c5b146e407a05484e2ce6b56d13cceea2db3a6ad98a0bbd5750d6c8b4a5b1d5bdea202da0d04216613eb7647a5289cf4b41d21c8f35b4d17c43f1fd1e27424
+Description: Clock widget for lnome's desktop
+
+Package: lnome-widget-nowplaying
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 113
+Depends: libcairo2, libglib2.0-0, libpipewire-0.3-0, libgdk-pixbuf-2.0-0, curl
+Filename: pool/trixie/main/l/lnome-widget-nowplaying/lnome-widget-nowplaying_0.1.0_amd64.deb
+Size: 43160
+MD5sum: 6d86493b51e153511e4b9eb2209565cf
+SHA1: c503b8125f52d68899e3d964c3ab863abc151b9a
+SHA256: 7bb50d1dd5037828cb35fe4158bee1281131da499736b581ea6adf87ffaa639a
+SHA512: a4a49aa84aa675e49d359d12202f0a024116125aee1ec325903450d1e51d081d5f4132e4b6424329bbc13cc070c19de1a7b176cab0075c56739f9fde52de903c
+Description: Now-playing widget for lnome's desktop
+ The song, its cover, buttons and a visualiser.
+
+Package: lnome
+Architecture: amd64
+Version: 0.1.0+git202612231609.9338fab59
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 48488
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.14.0), libcrypt1 (>= 1:4.1.0), libdisplay-info2 (>= 0.2.0), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgcr-base-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgles2, libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-4-1 (>= 4.6.0), libinput10 (>= 1.21.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libpipewire-0.3-0t64 (>= 0.3.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libxcb-cursor0 (>= 0.0.99), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), zlib1g (>= 1:1.2.0), libwayland-server0, libwayland-client0, libwayland-egl1, libxkbcommon-x11-0, libpam0g, libsecret-1-0, greetd, dbus-user-session, xdg-desktop-portal (>= 1.18), systemd, xkb-data, xwayland
+Recommends: pipewire-pulse, wireplumber, gnome-keyring
+Filename: pool/trixie/main/l/lnome/lnome_0.1.0+git202612231609.9338fab59_amd64.deb
+Size: 12582828
+MD5sum: dddcf19a8491ce7383849366229c51ed
+SHA1: 0113eca6bd2fdfb6cfb409675d9a6a037c5ff016
+SHA256: 8168bcbf493021c5affa8bd5c5c1c2748b314c8c307b093281399540b9ea2cd5
+SHA512: 8a4c2d81a2bbf32adafa70c1645f8614bef12ec22440625f0c5a85e2d34784327481e9a1fae2a50efcac2aae38c974a53158bc07099dcd03bf6f727c0cd57b6b
+Description: lnome desktop
+ A Wayland desktop built on the niri compositor: top bar, dock, app grid, quick settings,
+ notifications, lock and login screen, settings, portals and wallpapers. Installing it makes
+ its login screen the one the computer starts with (sudo lnome-login-screen gdm goes back).
+
+Package: lnome
+Architecture: amd64
+Version: 0.1.0+git202612231706.9ce93e726
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 48572
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.14.0), libcrypt1 (>= 1:4.1.0), libdisplay-info2 (>= 0.2.0), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgcr-base-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgles2, libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-4-1 (>= 4.6.0), libinput10 (>= 1.21.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libpipewire-0.3-0t64 (>= 0.3.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libxcb-cursor0 (>= 0.0.99), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), zlib1g (>= 1:1.2.0), libwayland-server0, libwayland-client0, libwayland-egl1, libxkbcommon-x11-0, libpam0g, libsecret-1-0, greetd, dbus-user-session, xdg-desktop-portal (>= 1.18), systemd, xkb-data, xwayland
+Recommends: pipewire-pulse, wireplumber, gnome-keyring
+Filename: pool/trixie/main/l/lnome/lnome_0.1.0+git202612231706.9ce93e726_amd64.deb
+Size: 12614568
+MD5sum: 2fde2bd17f480f6b442801534fc06735
+SHA1: 0045a3f55ba7918ee8e9745a34ec659a9389d740
+SHA256: 01f6b65adfb953416fa821d01e8d5ade27812521834cb83ed62448cfd43d4014
+SHA512: cd3a61194328088d57c32e0cb0e03e7a8ffad7f7039fc3a42f4234022f48ff3a4517fffd00fba47656486c94601380e8c6c4e3096f4a8150532014f3fec8e668
+Description: lnome desktop
+ A Wayland desktop built on the niri compositor: top bar, dock, app grid, quick settings,
+ notifications, lock and login screen, settings, portals and wallpapers. Installing it makes
+ its login screen the one the computer starts with (sudo lnome-login-screen gdm goes back).
+
+Package: lnome
+Architecture: amd64
+Version: 0.1.0+git202612231734.5a6ed4885
+Priority: optional
+Section: x11
+Maintainer: lnome <noreply@example.invalid>
+Installed-Size: 48572
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.14.0), libcrypt1 (>= 1:4.1.0), libdisplay-info2 (>= 0.2.0), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libgcr-base-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgles2, libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-4-1 (>= 4.6.0), libinput10 (>= 1.21.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libpipewire-0.3-0t64 (>= 0.3.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libxcb-cursor0 (>= 0.0.99), libxcb1 (>= 1.11.1), libxkbcommon0 (>= 0.5.0), zlib1g (>= 1:1.2.0), libwayland-server0, libwayland-client0, libwayland-egl1, libxkbcommon-x11-0, libpam0g, libsecret-1-0, greetd, dbus-user-session, xdg-desktop-portal (>= 1.18), systemd, xkb-data, xwayland
+Recommends: pipewire-pulse, wireplumber, gnome-keyring
+Filename: pool/trixie/main/l/lnome/lnome_0.1.0+git202612231734.5a6ed4885_amd64.deb
+Size: 12616760
+MD5sum: c761a24d77dd409b033a449df934a6cc
+SHA1: 170c7a0bce4c457d05a5ab91e239aae3df09a5fd
+SHA256: d1b3d60feb289b2ad1fc308795b89554abf5817f6267743f9490060c3e246641
+SHA512: 6d817561453d81fbbe3a4569f46dc5c769ce75b3c09a3b4a2c531134b3e145bc486e03b733a76115ac192413735185c088376dc42f236c99687e308061c08804
+Description: lnome desktop
+ A Wayland desktop built on the niri compositor: top bar, dock, app grid, quick settings,
+ notifications, lock and login screen, settings, portals and wallpapers. Installing it makes
+ its login screen the one the computer starts with (sudo lnome-login-screen gdm goes back).
+
+Package: steam
+Architecture: all
+Version: 1:1.0.0.83+blackholeos1
+Priority: optional
+Section: contrib/games
+Maintainer: ForceDev <62995666+ForceDeve@users.noreply.github.com>
+Depends: steam-installer, steam-devices
+Filename: pool/trixie/main/s/steam/steam_1.0.0.83+blackholeos1_all.deb
+Size: 936
+MD5sum: 53a34fbbf1292865979a240042efc5a4
+SHA1: 9f473a90cad853c9688dd3a4649310833af0d9b0
+SHA256: 787c2c5ef5b0aed5fdfe2d938adffc317a5714b76501dea1e46c3bd2eb4f8b04
+SHA512: ec9a8f829993238bdc09724ca42ea8798f68927d027231c748ae4cc69f9a70e4b3e190449019aace58c8dc9c71b4ee1202f5e090e43a77045b907ec9aabdd022
+Description: Steam (so "apt install steam" works on BlackholeOS)
+ Debian names its Steam package steam-installer; this installs it, with the udev
+ rules for game controllers. Needs 32-bit packages, which BlackholeOS turns on.
+ For NVIDIA graphics, blackholeos-update adds NVIDIA's 32-bit libraries; or use
+ "sudo blackholeos-drivers steam", which does everything at once.
+
