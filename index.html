@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>BlackholeOS apt repository</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;background:#0b0b10;color:#e6e6ee}code,pre{background:#1a1a24;padding:.15em .35em;border-radius:4px}pre{padding:1em;overflow:auto}a{color:#9ab}</style></head>
+<body><h1>BlackholeOS apt repository</h1>
+<p>Packages for BlackholeOS (Debian 13 "trixie", amd64): lnome and its add-ons, and FHI.</p>
+<p>BlackholeOS already has this set up. On another Debian 13 system:</p>
+<pre>sudo curl -fsSLo /usr/share/keyrings/blackholeos-archive-keyring.gpg \
+  https://forcedeve.github.io/blackholeos-apt/blackholeos-archive-keyring.gpg
+sudo curl -fsSLo /etc/apt/sources.list.d/blackholeos.sources \
+  https://forcedeve.github.io/blackholeos-apt/blackholeos.sources
+sudo apt update</pre>
+<p>Signing key fingerprint: <code>25B95D70385AACBD8D56A87286F683C9F1FEAF91</code></p>
+<p><a href="dists/trixie/main/binary-amd64/Packages">Package list</a></p>
+</body></html>

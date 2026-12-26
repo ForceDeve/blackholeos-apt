@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Sat, 26 Dec 2026 14:22:45 +0000
+Description: BlackholeOS packages for Debian 13 trixie
+Label: BlackholeOS
+Origin: BlackholeOS
+Suite: trixie
+Version: 13
+MD5Sum:
+ 3c5368ac4fe9e80417ab79bea2c436f1            27257 main/binary-amd64/Packages
+ 8c57957ee9c63a601712007235b12136             8006 main/binary-amd64/Packages.gz
+ 0368a5eb89848b618c3a88007be033e1             7356 main/binary-amd64/Packages.xz
+SHA1:
+ ba21b7074268b3e0b22e16797c0fd5bd828ed0f1            27257 main/binary-amd64/Packages
+ 2f253d072fd36e39db50e6a12c4f09f32e577efd             8006 main/binary-amd64/Packages.gz
+ 09cbd388413738687844b82ea8a1478b7f86a1be             7356 main/binary-amd64/Packages.xz
+SHA256:
+ 0e148b3e3872e21d4347cf173f133b448f21cd6b171b214841897ad17e6ea075            27257 main/binary-amd64/Packages
+ 809f18e34f9a5f455d79367ed20c370458b72d9464411271b3420ccb1debef2d             8006 main/binary-amd64/Packages.gz
+ 5f198eaa87ff4a493c9806c0c9d5e047fa8ea89955d49a7a4c1d8942f94c3929             7356 main/binary-amd64/Packages.xz
+SHA512:
+ 0f8c311f4c2899aacf1bc6817b6ee27aa20315c87a5624e00fdc80402fc5efba3f8d484468158e92eaa4838323e5a49a6899c42003452ca8ecd86abb107d9151            27257 main/binary-amd64/Packages
+ 82c9f4bffc93075cf40c4aa4dfec2b9acede342e2826e283c24c9b910b29f3f30915b001a71ae8f220c831a3b784c21aed591c51cdaad6be6a913d049d155031             8006 main/binary-amd64/Packages.gz
+ f3819eac2277fc196447dc4dd67c9efa1cbd07dc941d7f475766acc62f9d89b09f274bbe1aa1f7972f40cefa172d60ef8b1315917fbd09eafc8b29862bd835a7             7356 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQluV1wOFqsvY1WqHKG9oPJ8f6vkQUCay/NtQAKCRCG9oPJ8f6v
+keJlAQD8H43e55Y5rPsmvb/X/ZhHcVerULuHxOD+Nr/aI+rZdgD/eX44qZohKsdj
+24ZZQ+GeRPlELjARIo6QEQzS1V5Bng0=
+=DUhE
+-----END PGP SIGNATURE-----
